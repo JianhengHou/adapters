@@ -6,11 +6,14 @@ readme = "README.md"
 authors = [
     { name = "Jianheng Hou", email = "jianhenh@gmail.com" }
 ]
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = [
     "jinja2",
     "pyyaml",
 ]
+
+[project.optional-dependencies]
+harbor = ["harbor==0.18.0"]
 
 [project.scripts]
 agentpersonabench = "agentpersonabench.main:main"
