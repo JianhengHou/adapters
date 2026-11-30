@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Harbor adapter for AgentPersonaBench survey, chat, web, and os-app"
 readme = "README.md"
 authors = [
-    { name = "Jianheng Hou", email = "36116720+JianhengHou@users.noreply.github.com" }
+    { name = "Jianheng Hou", email = "jianhenh@gmail.com" }
 ]
 requires-python = ">=3.11"
 dependencies = [
